@@ -6,15 +6,15 @@
     from sklearn.metrics import mean_squared_error, mean_absolute_error, r2_score
     import matplotlib.pyplot as plt
 
-# Load dataset
+    # Load dataset
     X, y = fetch_california_housing(return_X_y=True)
 
-# Split dataset
+    # Split dataset
     X_train, X_test, y_train, y_test = train_test_split(
     X, y, test_size=0.2, random_state=42
     )
 
-# Create models
+    # Create models
     models = {
     "Linear Regression": LinearRegression(),
     "Polynomial Regression": make_pipeline(
@@ -22,7 +22,7 @@
     )
     }
 
-# Train, predict, evaluate and plot
+    # Train, predict, evaluate and plot
     for name, model in models.items():
 
     model.fit(X_train, y_train)
